@@ -1,0 +1,67 @@
+.taskWrapper {
+  margin-bottom: 24px;
+}
+
+.form {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  align-items: flex-end;
+  margin-bottom: 16px;
+}
+
+.formLabel {
+  min-width: 260px;
+}
+
+.tableWrapper {
+  margin-bottom: 18px;
+}
+
+.cell {
+  vertical-align: top;
+}
+
+.cellInner {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.dishName {
+  font-size: 0.9rem;
+}
+
+.cellButton {
+  align-self: flex-start;
+  padding-inline: 12px;
+  font-size: 0.8rem;
+}
+
+.servedContainer {
+  margin-top: 10px;
+  padding-top: 10px;
+  border-top: 1px dashed var(--border-subtle);
+}
+
+.servedTitle {
+  font-size: 1rem;
+  margin-bottom: 6px;
+}
+
+.servedList {
+  margin-top: 4px;
+  padding-left: 18px;
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.servedItem {
+  font-size: 0.9rem;
+}
+
+.servedEmpty {
+  font-size: 0.9rem;
+  color: var(--text-muted);
+}

@@ -1,0 +1,69 @@
+.taskWrapper {
+  margin-bottom: 24px;
+}
+
+.cardContainer {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 10px;
+}
+
+.messageText {
+  min-height: 20px;
+  font-size: 0.98rem;
+  margin-bottom: 4px;
+}
+
+.messageSuccess {
+  color: var(--success);
+}
+
+.messageError {
+  color: var(--danger);
+}
+
+.card {
+  width: 360px;
+  padding: 16px 14px 18px;
+  border-radius: var(--radius-md);
+  border: 1px solid var(--border-subtle);
+  background: radial-gradient(circle at top, #020617 0, #020617 70%);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 10px;
+  transition: border-color 0.2s ease, box-shadow 0.2s ease,
+    transform 0.1s ease;
+}
+
+.cardBorderSuccess {
+  border-color: rgba(34, 197, 94, 0.8);
+  box-shadow: 0 0 0 1px rgba(34, 197, 94, 0.3);
+}
+
+.cardBorderError {
+  border-color: rgba(239, 68, 68, 0.8);
+  box-shadow: 0 0 0 1px rgba(239, 68, 68, 0.3);
+}
+
+.cardImage {
+  object-fit: contain;
+}
+
+.cardWord {
+  margin-top: 4px;
+  font-size: 1.1rem;
+}
+
+.form {
+  width: 100%;
+  margin-top: 6px;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.form button {
+  align-self: flex-start;
+}

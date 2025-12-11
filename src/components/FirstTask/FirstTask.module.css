@@ -1,0 +1,60 @@
+.taskWrapper {
+  margin-bottom: 24px;
+}
+
+.card {
+  background: radial-gradient(circle at top, #020617 0, #020617 60%);
+  border-radius: var(--radius-md);
+  border: 1px solid var(--border-subtle);
+  padding: 20px 18px;
+}
+
+.form {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+.field {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.actionsRow {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  margin-top: 4px;
+  flex-wrap: wrap;
+}
+
+.submitButton {
+  min-width: 96px;
+}
+
+.messageWrapper {
+  min-height: 22px;
+}
+
+
+.messageText {
+  font-size: 0.95rem;
+}
+
+.messageSuccess {
+  color: var(--success);
+}
+
+.messageSuccess::after {
+  content: " 😃";
+  font-size: 1.6rem;
+}
+
+.messageError {
+  color: var(--danger);
+}
+
+.messageIvan {
+  color: #60a5fa;
+}
